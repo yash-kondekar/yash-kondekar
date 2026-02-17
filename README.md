@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi 👋, I'm Yash Kondekar
 
-<!--
-**yash-kondekar/yash-kondekar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Java Backend Developer | Spring Boot | REST APIs | MySQL
 
-Here are some ideas to get you started:
+Passionate backend developer focused on building scalable applications using Java and Spring Boot.  
+Currently working on improving system design, problem-solving skills, and building real-world backend projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack
+
+- 💻 Java
+- 🌱 Spring Boot
+- 🗄️ MySQL
+- 🔗 REST APIs
+- 🛠️ Git & GitHub
+- 🌐 HTML, CSS, JavaScript (Basics)
+
+---
+
+## 📌 Currently Learning
+
+- Advanced Spring Boot
+- Data Structures & Algorithms
+- Backend Architecture & Best Practices
+
+---
+
+## 🎯 Career Goal
+
+To become a highly skilled Full Stack Developer and build impactful software solutions.
+
+---
+
+## 📫 Connect With Me
+
+- 📍 Kolhapur, India
+- 💼 LinkedIn: linkedin.com/in/yash-kondekar
+- 📧 Email: yashkondekar03@gmail.com
