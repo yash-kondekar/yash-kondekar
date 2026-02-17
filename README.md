@@ -37,3 +37,5 @@ To become a highly skilled Full Stack Developer and build impactful software sol
 - 📍 Kolhapur, India
 - 💼 LinkedIn: linkedin.com/in/yash-kondekar
 - 📧 Email: yashkondekar03@gmail.com
+- 📱 Mobile: +91-9422797933
+
